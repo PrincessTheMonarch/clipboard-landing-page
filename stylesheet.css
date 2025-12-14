@@ -1,0 +1,211 @@
+.attribution { font-size: 14px; text-align: center; padding: 40px 0px; color: hsl(210, 10%, 33%);}
+.attribution a { color: hsl(228, 45%, 44%); text-decoration: none;}
+/* page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Bai Jamjuree', system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: hsl(210, 10%, 33%);
+}
+p{
+    color: hsl(201, 11%, 66%);
+    line-height: 160%;
+}
+h1{font-size: 44px; }
+h2{font-size: 32px; }
+h3{font-size: 24px; }
+
+
+/* hero section */
+.hero{
+    background-image: url(/images/bg-header-desktop.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 120px 400px;
+    gap: 40px;
+}
+.button{
+    display: flex;
+    gap: 24px;
+}
+
+.button a {
+    text-decoration: none;
+    color: whitesmoke;
+    width: 200px;
+    height: 56px;
+    border-radius: 24px;
+    padding: 16px;
+    box-shadow: 0.5px 0.5px 2px 1px hsl(210, 10%, 33%);
+}
+
+.button1{background-color: hsl(171, 66%, 44%);}
+.button2{background-color: hsl(233, 100%, 69%);}
+
+.button1:hover{ background-color: hsl(171, 60%, 62%);}
+.button2:hover{background-color: hsl(233, 98%, 76%);}
+
+/* section 1, 2 and 3 (elements here have the same clas) */
+.section-top{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 400px;
+}
+
+.section1-buttom{
+    margin: 80px 400px 80px -40px;
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+.section1-buttom .texts {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#section2 , #section3 {padding: 80px 0;}
+
+/* section 3 */
+#section3 .texts{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    padding: 80px 200px;
+    align-items: center;
+}
+
+#section3 text{
+    text-align: center;
+}
+
+.text img {width: 64px; margin: auto;}
+
+/* company logo */
+#company-logos{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 80px 200px;
+    width: 100%;
+}
+
+.section4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 120px 600px;
+    gap: 40px;
+}
+/* footer */
+#footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 200px;
+}
+.navs{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 80px;
+    row-gap: 24px;
+}
+
+.navs a{
+    text-decoration: none;
+    color: hsl(210, 10%, 33%);
+}
+.navs a:hover{
+    color:  hsl(171, 66%, 44%);
+    font-weight: 600;
+}
+
+#social-links{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+.icon:hover{
+    fill: hsl(171, 66%, 44%);
+}
+
+footer{
+    background-color: hsl(0, 0%, 84%);
+}
+
+/* mobile view */
+@media (max-width:390px) {
+    body{font-size: 14px;}
+    .hero{
+        background-image: url(/images/bg-header-mobile.png);
+        padding: 80px 24px;
+        gap: 24px;
+    }
+    .button{
+        flex-direction: column;
+        gap: 24px;
+        width: 100%;
+    }
+    .button a{
+        width: 100%;
+        height: 48px;
+    }
+    .section-top{
+        padding: 40px 24px;
+    }
+    .section1-buttom{
+        margin: 0;
+        flex-direction: column;
+        padding: 24px 24px;
+        gap: 24px;
+    }
+    .section1-buttom img{width: 100%;}
+    .text{text-align: center;}
+    #section2, #section3{padding: 24px;}
+    #section3 .texts{
+        flex-direction: column;
+        padding: 24px 24px;
+        gap: 16px;
+    }
+    .text img {width: 40px;}
+    #company-logos{flex-direction: column;
+        padding: 24px 24px;
+        width: 50%;
+        gap: 40px;
+        margin: auto;
+    }
+    .section4{
+        padding: 80px 24px;
+        gap: 24px;
+    }
+    #footer{
+        flex-direction: column;
+        padding: 40px 24px;
+        gap: 40px;
+        text-align: center;
+    }
+    .navs{
+        grid-template-columns: 100%;
+        row-gap: 16px;
+    }
+    #footer img{width: 25%;}
+    .attribution{padding: 24px;}
+}
